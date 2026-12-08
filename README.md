@@ -4,7 +4,7 @@
   <img alt="Website Building Playbook" src="docs/banner-light.svg">
 </picture>
 
-![License](https://img.shields.io/badge/license-MIT-0080FF) ![Live](https://img.shields.io/badge/live-convertleads.pro-0080FF) ![Stack](https://img.shields.io/badge/stack-Lovable%20%2B%20Claude%20%2B%20Vercel-0080FF)
+![License](https://img.shields.io/badge/license-MIT-0080FF) ![Live](https://img.shields.io/badge/live-convertleads.xyz-0080FF) ![Stack](https://img.shields.io/badge/stack-Lovable%20%2B%20Claude%20%2B%20Vercel-0080FF)
 
 # Lovable + Claude = 10k$ Website (almost) for free
 
@@ -108,7 +108,7 @@ Check on Dekstop and Phone if everthing works properly. Ask Lovable to fix, and 
 | [`snippets/`](snippets/) | Reusable code patterns pulled from the live site, genericized |
 | [`blocks/`](blocks/) | UI sections sourced from 21st.dev/Magic UI and adapted, credited to source |
 
-Built by [Nicola Da Dalto](https://convertleads.pro), AI marketing automation
+Built by [Nicola Da Dalto](https://www.convertleads.xyz), AI marketing automation
 and growth systems.
 
 ## License
